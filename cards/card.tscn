@@ -1,8 +1,8 @@
 [gd_scene load_steps=6 format=3 uid="uid://cwbieayvnpxx5"]
 
 [ext_resource type="Script" uid="uid://cpb2pdislq3gq" path="res://cards/card.gd" id="1_4k7q8"]
-[ext_resource type="Texture2D" uid="uid://d1h143664mfkn" path="res://Assets/art/Sprites/tile_0121.png" id="2_4k7q8"]
 [ext_resource type="Material" uid="uid://d30aqi80c1nrc" path="res://Assets/art/Materials/white_sprite_material.tres" id="2_f61jr"]
+[ext_resource type="Texture2D" uid="uid://0w4whsgq6efa" path="res://icon.svg" id="3_4k7q8"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jsqqk"]
 outline_size = 3
@@ -32,9 +32,10 @@ mouse_filter = 2
 
 [node name="TextureRect" type="TextureRect" parent="Area2D/Polygon2D/Control"]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-texture = ExtResource("2_4k7q8")
+offset_right = 128.0
+offset_bottom = 128.0
+scale = Vector2(0.30403668, 0.3059537)
+texture = ExtResource("3_4k7q8")
 
 [node name="Label" type="Label" parent="Area2D/Polygon2D/Control"]
 layout_mode = 0
