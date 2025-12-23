@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://cng4j1hh1h7r1"]
+
+[ext_resource type="Script" uid="uid://jvrkusp0l5bc" path="res://manager.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cwbieayvnpxx5" path="res://cards/card.tscn" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://c2mrrcn5j72x3" path="res://dottedoutline.gd" id="3_h2yge"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Manager" type="Node2D" parent="."]
+script = ExtResource("1_ig7tw")
+
+[node name="Card" parent="Manager" instance=ExtResource("2_0xm2m")]
+position = Vector2(219, 138)
+
+[node name="Card2" parent="Manager" instance=ExtResource("2_0xm2m")]
+position = Vector2(375, 190)
+
+[node name="Cardslot" type="Node2D" parent="."]
+
+[node name="Polygon2D" type="Polygon2D" parent="Cardslot"]
+position = Vector2(24, 311)
+color = Color(1, 1, 1, 0)
+polygon = PackedVector2Array(168, 62, 169, 212, 269, 212, 269, 62)
+
+[node name="Dottedoutline" type="Node2D" parent="Cardslot/Polygon2D"]
+script = ExtResource("3_h2yge")

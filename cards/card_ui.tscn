@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://bypx1mqvo7opo"]
+
+[ext_resource type="Script" uid="uid://pp46n1aiihei" path="res://cards/card_ui.gd" id="1_hpx8p"]
+[ext_resource type="StyleBox" path="res://Card base stylebox.tres" id="1_yqnp2"]
+[ext_resource type="Texture2D" uid="uid://bkonoaoj7ahgm" path="res://Assets/art/Sprites/tile_0104.png" id="2_hpx8p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bfk22"]
+size = Vector2(104, 146)
+
+[node name="CardUI" type="Control"]
+layout_mode = 3
+anchor_right = 0.090277776
+anchor_bottom = 0.22685185
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hpx8p")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 105.0
+offset_bottom = 147.0
+theme_override_styles/panel = ExtResource("1_yqnp2")
+
+[node name="Icon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 50.0
+offset_right = 74.0
+offset_bottom = 90.0
+texture = ExtResource("2_hpx8p")
+
+[node name="Cost" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "2"
+
+[node name="detector" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="detector"]
+position = Vector2(52, 74)
+shape = SubResource("RectangleShape2D_bfk22")
+
+[connection signal="mouse_entered" from="detector" to="." method="_on_detector_mouse_entered"]
+[connection signal="mouse_exited" from="detector" to="." method="_on_detector_mouse_exited"]
